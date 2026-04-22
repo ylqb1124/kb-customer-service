@@ -1,0 +1,16 @@
+{
+  "knowledge_source_path": "/knowledge/data",
+  "knowledge_base_path": "/knowledge/db/milvus_kb.db",
+  "documents_path": "/knowledge/documents/",
+  "base_model": "/config/qwen2.5-3B-Instruct",
+  "vllm_endpoint": "http://127.0.0.1:6006/v1",
+  "embedding_model": "/config/bge-small-zh-v1.5",
+  "cross_encoder_model": "/config/mmarco-mMiniLMv2-L12-H384-v1",
+  "embedding_dimension": 512,
+  "chunk_size": 512,
+  "chunk_overlap": 100,
+  "system_prompt": "/core/prompts/system_prompt.txt",
+  "rag_summize_prompt": "/core/prompts/rag_prompt.txt",
+  "model_name": "customer_service",
+  "collection_name": "customer_service_kb"
+}
